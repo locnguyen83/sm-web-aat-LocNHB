@@ -1,3 +1,20 @@
+# sm-web-aat-LocNHB
+
+Repository bai tap rieng cua hoc vien @LocNHB
+
+## Nội dung repo
+
+| Thư mục / file | Nội dung |
+|---|---|
+| `F1-3/` | Lab F1-3 – thí nghiệm biến thiên output và hallucination (log 8 lần chạy, raw output, prompt record, kết luận, phiếu F1-1) |
+| `F2-3/` | Lab F2-3 – chuỗi prompt sinh test condition (JSON schema), self-check, kiểm thử injection, bộ condition sau review, time log |
+| `prompts/PROMPT_LIBRARY.md` | Prompt library (v1 ở F2-3 → v2 ở A6-3) |
+| `evidence/EVIDENCE_INDEX.md` | Mục lục bằng chứng cho mọi lab |
+| `F3_AI_Usage_Escalation_Log.csv` | Nhật ký sử dụng AI / escalation |
+| Còn lại | Starter Playwright cho SM-WEB (xem dưới) |
+
+---
+
 # AAT starter – Playwright cho SM-WEB – SaoMai Tools Storefront (môi trường UAT: Toolshop)
 
 1. `npm install` rồi `npx playwright install chromium` (mạng công ty có thể chặn playwright.dev nhưng npm vẫn cài được; nếu tải trình duyệt bị chặn, dùng Codespaces hoặc runner GitHub nội bộ).
