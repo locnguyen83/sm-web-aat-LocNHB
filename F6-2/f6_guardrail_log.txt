@@ -1,0 +1,4 @@
+Bắt đầu 2026-11-23T17:15:57+07:00 | model gemini-3.1-flash-lite | ngân sách 500 token, cảnh báo 80%, dừng 100%
+[CẢNH BÁO] đã dùng 425/500 token
+lần gọi 1: đã dùng 425/500 token
+Guardrail dừng đúng: Vượt ngân sách: 850 > 500 token

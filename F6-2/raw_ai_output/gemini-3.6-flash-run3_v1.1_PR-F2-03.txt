@@ -1,0 +1,15 @@
+```json
+{
+  "missing": [
+    {
+      "req_id": "REQ-SF-01",
+      "reason": "Thiếu ca âm / biên kiểm tra khi khách chọn sản phẩm ở trạng thái còn hàng nhưng không chọn số lượng hoặc nhập số lượng không hợp lệ ngay tại trang chi tiết sản phẩm trước khi bấm 'Thêm vào giỏ'."
+    },
+    {
+      "req_id": "REQ-SF-14",
+      "reason": "Thiếu ca kiểm tra âm/thất bại cho quy trình thanh toán (ví dụ: thanh toán thất bại do lỗi cổng thanh toán/hệ thống thì không tạo hóa đơn và xử lý thông báo lỗi)."
+    }
+  ],
+  "unsupported": []
+}
+```

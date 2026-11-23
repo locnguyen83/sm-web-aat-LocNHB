@@ -1,0 +1,21 @@
+{
+  "missing": [
+    {
+      "req_id": "REQ-SF-03",
+      "reason": "Thiếu ca âm cho giá trị biên dưới (ví dụ: số lượng âm như -1) để kiểm tra đầy đủ điều kiện < 1."
+    },
+    {
+      "req_id": "REQ-SF-03",
+      "reason": "Thiếu ca âm cho giá trị biên trên (ví dụ: số lượng 12) để kiểm tra đầy đủ điều kiện > 10."
+    },
+    {
+      "req_id": "REQ-SF-22",
+      "reason": "Thiếu ca âm cho định dạng số thẻ (ví dụ: sai định dạng 0000-0000-0000-0000)."
+    },
+    {
+      "req_id": "REQ-SF-22",
+      "reason": "Thiếu ca âm cho CVV có 5 chữ số (vượt quá giới hạn 3-4 chữ số)."
+    }
+  ],
+  "unsupported": []
+}

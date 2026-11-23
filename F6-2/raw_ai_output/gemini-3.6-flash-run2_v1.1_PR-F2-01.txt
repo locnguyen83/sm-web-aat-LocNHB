@@ -1,0 +1,52 @@
+[
+  {
+    "req_id": "REQ-SF-01",
+    "mo_ta": "Khách thêm sản phẩm vào giỏ từ trang chi tiết sản phẩm với số lượng chọn được.",
+    "quy_tac": "Giỏ hàng có thêm N đơn vị và biểu tượng giỏ hàng hiển thị đúng số lượng mới khi chọn số lượng N và bấm 'Thêm vào giỏ' tại trang chi tiết sản phẩm còn hàng."
+  },
+  {
+    "req_id": "REQ-SF-02",
+    "mo_ta": "Sản phẩm hết hàng không được thêm vào giỏ.",
+    "quy_tac": "Nút 'Thêm vào giỏ' bị vô hiệu hóa hoặc hệ thống hiển thị thông báo lỗi khi sản phẩm hết hàng; giỏ hàng không bị thay đổi."
+  },
+  {
+    "req_id": "REQ-SF-03",
+    "mo_ta": "Số lượng mỗi sản phẩm trong giỏ từ 1 đến 10.",
+    "quy_tac": "Giới hạn số lượng cho phép từ 1 đến 10. Khi nhập số lượng < 1 (giá trị nhỏ hơn 1) hoặc > 10 (giá trị lớn hơn 10) thì hệ thống không chấp nhận và hiển thị thông báo lỗi."
+  },
+  {
+    "req_id": "REQ-SF-04",
+    "mo_ta": "Khách thay đổi số lượng hoặc xóa dòng sản phẩm; tổng tiền cập nhật ngay.",
+    "quy_tac": "Thành tiền của dòng sản phẩm và tổng tiền giỏ hàng phải được tự động tính toán lại chính xác ngay lập tức khi khách hàng thay đổi số lượng hoặc xóa sản phẩm."
+  },
+  {
+    "req_id": "REQ-SF-07",
+    "mo_ta": "Giỏ của khách đã đăng nhập được giữ lại khi đăng xuất và đăng nhập lại.",
+    "quy_tac": "Dữ liệu giỏ hàng của tài khoản đã đăng nhập phải giữ nguyên không đổi sau khi thực hiện đăng xuất rồi đăng nhập lại."
+  },
+  {
+    "req_id": "REQ-SF-10",
+    "mo_ta": "Checkout gồm 4 bước: Giỏ hàng → Đăng nhập → Địa chỉ thanh toán → Phương thức thanh toán.",
+    "quy_tac": "Hệ thống chặn không cho phép chuyển sang bước tiếp theo nếu thông tin ở bước hiện tại/bước trước đó chưa hợp lệ."
+  },
+  {
+    "req_id": "REQ-SF-11",
+    "mo_ta": "Khách chưa đăng nhập phải đăng nhập hoặc đăng ký trước khi nhập địa chỉ.",
+    "quy_tac": "Hệ thống bắt buộc hiển thị form đăng nhập/đăng ký tại bước 2 đối với khách hàng chưa đăng nhập trước khi cho phép tiến hành nhập địa chỉ."
+  },
+  {
+    "req_id": "REQ-SF-12",
+    "mo_ta": "Địa chỉ thanh toán bắt buộc: địa chỉ, thành phố, tỉnh/bang, quốc gia, mã bưu chính.",
+    "quy_tac": "Các trường thông tin bắt buộc gồm: địa chỉ, thành phố, tỉnh/bang, quốc gia, mã bưu chính. Nếu thiếu bất kỳ một trường nào, hệ thống không cho phép chuyển sang bước 4 và hiển thị thông báo lỗi tại trường tương ứng."
+  },
+  {
+    "req_id": "REQ-SF-14",
+    "mo_ta": "Thanh toán thành công tạo hóa đơn có mã duy nhất và thông báo xác nhận.",
+    "quy_tac": "Khi thanh toán thành công, hệ thống phải hiển thị thông báo xác nhận kèm mã hóa đơn duy nhất, đồng thời hóa đơn phải xuất hiện trong mục 'Hóa đơn' của tài khoản."
+  },
+  {
+    "req_id": "REQ-SF-22",
+    "mo_ta": "Thẻ tín dụng: số thẻ định dạng 0000-0000-0000-0000; ngày hết hạn MM/YYYY không ở quá khứ; CVV 3–4 chữ số; tên chủ thẻ.",
+    "quy_tac": "Định dạng bắt buộc: Số thẻ là 0000-0000-0000-0000; Ngày hết hạn dạng MM/YYYY và thời gian không thuộc về quá khứ; CVV từ 3–4 chữ số; Yêu cầu nhập tên chủ thẻ. Khi có bất kỳ trường nào sai định dạng hoặc vi phạm điều kiện, hệ thống không thực hiện thanh toán và hiển thị thông báo lỗi."
+  }
+]

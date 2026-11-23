@@ -1,0 +1,11 @@
+```json
+{
+  "missing": [
+    {
+      "req_id": "REQ-SF-22",
+      "reason": "Thiếu ca kiểm tra âm/báo lỗi khi để trống hoặc nhập sai định dạng cho trường Tên chủ thẻ (mặc dù SRS yêu cầu Tên chủ thẻ và xử lý khi trường sai định dạng)."
+    }
+  ],
+  "unsupported": []
+}
+```

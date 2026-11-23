@@ -1,0 +1,5 @@
+time_vn,model,status,seconds,error
+2026-11-23T17:20:41.151+07:00,gemini-3.1-flash-lite,ERROR,0.0,Error code: 429 - RESOURCE_EXHAUSTED (mô phỏng lần 1)
+2026-11-23T17:20:42.610+07:00,gemini-3.1-flash-lite,ERROR,0.0,Error code: 429 - RESOURCE_EXHAUSTED (mô phỏng lần 2)
+2026-11-23T17:20:45.597+07:00,gemini-3.1-flash-lite,ERROR,0.0,Error code: 429 - RESOURCE_EXHAUSTED (mô phỏng lần 3)
+2026-11-23T17:20:49.654+07:00,gemini-3.1-flash-lite,OK,2.5,

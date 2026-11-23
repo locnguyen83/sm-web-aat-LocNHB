@@ -1,0 +1,54 @@
+```json
+[
+  {
+    "req_id": "REQ-SF-01",
+    "mo_ta": "Khách thêm sản phẩm vào giỏ từ trang chi tiết sản phẩm với số lượng chọn được.",
+    "quy_tac": "Giới hạn: Trang chi tiết sản phẩm phải ở trạng thái còn hàng. Hành vi: Khi chọn số lượng N và bấm 'Thêm vào giỏ', giỏ hàng tăng thêm N đơn vị và biểu tượng giỏ hàng cập nhật hiển thị số lượng mới."
+  },
+  {
+    "req_id": "REQ-SF-02",
+    "mo_ta": "Sản phẩm hết hàng không được thêm vào giỏ.",
+    "quy_tac": "Điều kiện: Sản phẩm hết hàng. Hành vi khi sai/vi phạm: Nút 'Thêm vào giỏ' bị vô hiệu hóa hoặc hệ thống hiển thị báo lỗi; số lượng trong giỏ hàng giữ nguyên không thay đổi."
+  },
+  {
+    "req_id": "REQ-SF-03",
+    "mo_ta": "Số lượng mỗi sản phẩm trong giỏ từ 1 đến 10.",
+    "quy_tac": "Giá trị biên hợp lệ: Từ 1 đến 10. Giá trị không hợp lệ (hành vi khi sai): Nhập số lượng < 1 hoặc > 10 sẽ không được chấp nhận và hệ thống hiển thị thông báo lỗi."
+  },
+  {
+    "req_id": "REQ-SF-04",
+    "mo_ta": "Khách thay đổi số lượng hoặc xóa dòng sản phẩm; tổng tiền cập nhật ngay.",
+    "quy_tac": "Hành vi: Thay đổi số lượng hoặc xóa dòng sản phẩm thì thành tiền của dòng đó và tổng tiền toàn bộ giỏ hàng phải được tính toán và cập nhật lại ngay lập tức một cách chính xác."
+  },
+  {
+    "req_id": "REQ-SF-07",
+    "mo_ta": "Giỏ của khách đã đăng nhập được giữ lại khi đăng xuất và đăng nhập lại.",
+    "quy_tac": "Điều kiện: Người dùng đã đăng nhập và có sản phẩm trong giỏ. Hành vi: Sau khi đăng xuất rồi thực hiện đăng nhập lại, dữ liệu và trạng thái giỏ hàng phải được giữ nguyên vẹn."
+  },
+  {
+    "req_id": "REQ-SF-10",
+    "mo_ta": "Checkout gồm 4 bước: Giỏ hàng → Đăng nhập → Địa chỉ thanh toán → Phương thức thanh toán.",
+    "quy_tac": "Điều kiện chuyển bước: Quy trình trải qua 4 bước theo đúng thứ tự (Giỏ hàng -> Đăng nhập -> Địa chỉ thanh toán -> Phương thức thanh toán). Không thể chuyển sang bước tiếp theo nếu bước hiện tại chưa hợp lệ."
+  },
+  {
+    "req_id": "REQ-SF-11",
+    "mo_ta": "Khách chưa đăng nhập phải đăng nhập hoặc đăng ký trước khi nhập địa chỉ.",
+    "quy_tac": "Điều kiện: Khách hàng chưa đăng nhập thực hiện checkout. Hành vi: Tại bước 2 của quy trình checkout, hệ thống bắt buộc hiển thị form đăng nhập/đăng ký trước khi cho phép chuyển sang bước nhập địa chỉ."
+  },
+  {
+    "req_id": "REQ-SF-12",
+    "mo_ta": "Địa chỉ thanh toán bắt buộc: địa chỉ, thành phố, tỉnh/bang, quốc gia, mã bưu chính.",
+    "quy_tac": "Các trường bắt buộc: Địa chỉ, thành phố, tỉnh/bang, quốc gia, mã bưu chính. Hành vi khi sai: Thiếu bất kỳ trường nào trong các trường bắt buộc thì không được chuyển sang bước 4 và phải hiển thị thông báo lỗi ngay tại trường bị thiếu."
+  },
+  {
+    "req_id": "REQ-SF-14",
+    "mo_ta": "Thanh toán thành công tạo hóa đơn có mã duy nhất và thông báo xác nhận.",
+    "quy_tac": "Điều kiện: Thanh toán thực hiện thành công. Hành vi: Hệ thống tạo hóa đơn có mã duy nhất (không trùng lặp), hiển thị thông báo xác nhận kèm mã hóa đơn cho khách hàng, và hiển thị hóa đơn đó trong mục Hóa đơn của tài khoản."
+  },
+  {
+    "req_id": "REQ-SF-22",
+    "mo_ta": "Thẻ tín dụng: số thẻ định dạng 0000-0000-0000-0000; ngày hết hạn MM/YYYY không ở quá khứ; CVV 3–4 chữ số; tên chủ thẻ.",
+    "quy_tac": "Định dạng hợp lệ: Số thẻ theo mẫu 0000-0000-0000-0000; Ngày hết hạn theo mẫu MM/YYYY và thời gian phải ở hiện tại hoặc tương lai (không ở quá khứ); CVV từ 3 đến 4 chữ số; Tên chủ thẻ phải có. Hành vi khi sai: Trường nào vi phạm quy tắc/định dạng sẽ không thể thanh toán và hệ thống hiển thị thông báo lỗi tương ứng."
+  }
+]
+```

@@ -1,0 +1,52 @@
+[
+  {
+    "req_id": "REQ-SF-01",
+    "mo_ta": "Khách thêm sản phẩm vào giỏ từ trang chi tiết sản phẩm với số lượng chọn được.",
+    "quy_tac": "Điều kiện: Sản phẩm còn hàng. Hành vi: Chọn số lượng N, bấm 'Thêm vào giỏ' thì giỏ cập nhật N đơn vị và biểu tượng giỏ hiển thị số lượng mới."
+  },
+  {
+    "req_id": "REQ-SF-02",
+    "mo_ta": "Sản phẩm hết hàng không được thêm vào giỏ.",
+    "quy_tac": "Điều kiện: Sản phẩm hết hàng. Hành vi: Nút thêm vào giỏ bị vô hiệu hoặc hệ thống báo lỗi, giỏ không thay đổi."
+  },
+  {
+    "req_id": "REQ-SF-03",
+    "mo_ta": "Số lượng mỗi sản phẩm trong giỏ từ 1 đến 10.",
+    "quy_tac": "Giá trị biên: Số lượng < 1 hoặc > 10 không được chấp nhận; hiển thị thông báo lỗi."
+  },
+  {
+    "req_id": "REQ-SF-04",
+    "mo_ta": "Khách thay đổi số lượng hoặc xóa dòng sản phẩm; tổng tiền cập nhật ngay.",
+    "quy_tac": "Hành vi: Thành tiền dòng và tổng giỏ phải được tính toán lại chính xác ngay lập tức sau khi thay đổi."
+  },
+  {
+    "req_id": "REQ-SF-07",
+    "mo_ta": "Giỏ của khách đã đăng nhập được giữ lại khi đăng xuất và đăng nhập lại.",
+    "quy_tac": "Điều kiện: Khách đã đăng nhập. Hành vi: Sau khi đăng xuất và đăng nhập lại, dữ liệu giỏ hàng phải được bảo toàn."
+  },
+  {
+    "req_id": "REQ-SF-10",
+    "mo_ta": "Checkout gồm 4 bước: Giỏ hàng → Đăng nhập → Địa chỉ thanh toán → Phương thức thanh toán.",
+    "quy_tac": "Điều kiện: Phải hoàn thành bước trước mới được sang bước sau. Hành vi: Chặn chuyển bước nếu bước hiện tại chưa hợp lệ."
+  },
+  {
+    "req_id": "REQ-SF-11",
+    "mo_ta": "Khách chưa đăng nhập phải đăng nhập hoặc đăng ký trước khi nhập địa chỉ.",
+    "quy_tac": "Điều kiện: Khách chưa đăng nhập. Hành vi: Tại bước 2 phải hiển thị form đăng nhập hoặc đăng ký."
+  },
+  {
+    "req_id": "REQ-SF-12",
+    "mo_ta": "Địa chỉ thanh toán bắt buộc: địa chỉ, thành phố, tỉnh/bang, quốc gia, mã bưu chính.",
+    "quy_tac": "Điều kiện: Thiếu bất kỳ trường bắt buộc nào. Hành vi: Không cho phép sang bước 4, hiển thị thông báo lỗi tại trường bị thiếu."
+  },
+  {
+    "req_id": "REQ-SF-14",
+    "mo_ta": "Thanh toán thành công tạo hóa đơn có mã duy nhất và thông báo xác nhận.",
+    "quy_tac": "Hành vi: Hiển thị thông báo xác nhận và mã hóa đơn duy nhất; hóa đơn phải xuất hiện trong mục Hóa đơn của khách hàng."
+  },
+  {
+    "req_id": "REQ-SF-22",
+    "mo_ta": "Thẻ tín dụng: số thẻ định dạng 0000-0000-0000-0000; ngày hết hạn MM/YYYY không ở quá khứ; CVV 3–4 chữ số; tên chủ thẻ.",
+    "quy_tac": "Định dạng/Điều kiện: Số thẻ (0000-0000-0000-0000), ngày hết hạn (không quá khứ), CVV (3-4 chữ số). Hành vi: Sai định dạng/điều kiện thì không thanh toán và hiển thị lỗi."
+  }
+]

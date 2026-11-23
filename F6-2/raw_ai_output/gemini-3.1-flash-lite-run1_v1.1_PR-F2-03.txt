@@ -1,0 +1,30 @@
+{
+  "missing": [
+    {
+      "req_id": "REQ-SF-03",
+      "reason": "Thiếu ca âm cho số lượng là số âm (ví dụ: -1) để kiểm tra đầy đủ biên dưới."
+    },
+    {
+      "req_id": "REQ-SF-22",
+      "reason": "Thiếu ca âm cho CVV có 5 chữ số (vượt quá biên trên) để kiểm tra đầy đủ biên của CVV."
+    },
+    {
+      "req_id": "REQ-SF-22",
+      "reason": "Thiếu ca âm cho ngày hết hạn là ngày hiện tại (biên hợp lệ) và ngày tương lai (hợp lệ) để kiểm tra ranh giới của điều kiện 'không ở quá khứ'."
+    }
+  ],
+  "unsupported": [
+    {
+      "req_id": "REQ-SF-04",
+      "reason": "Condition C-07 chỉ kiểm tra thay đổi số lượng, thiếu ca kiểm tra xóa dòng sản phẩm như yêu cầu gốc đã nêu."
+    },
+    {
+      "req_id": "REQ-SF-07",
+      "reason": "Condition C-08 sử dụng cụm từ 'dữ liệu giỏ hàng phải được bảo toàn' không khớp chính xác với trích dẫn 'giỏ còn nguyên' trong SRS."
+    },
+    {
+      "req_id": "REQ-SF-14",
+      "reason": "Condition C-12 thiếu kiểm tra việc hóa đơn xuất hiện trong mục Hóa đơn như yêu cầu gốc đã nêu."
+    }
+  ]
+}

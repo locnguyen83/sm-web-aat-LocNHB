@@ -1,0 +1,7 @@
+                      time_vn                 model status  seconds                                                 error  gap_s_from_prev
+2026-11-23T17:20:41.151+07:00 gemini-3.1-flash-lite  ERROR      0.0 Error code: 429 - RESOURCE_EXHAUSTED (mô phỏng lần 1)              NaN
+2026-11-23T17:20:42.610+07:00 gemini-3.1-flash-lite  ERROR      0.0 Error code: 429 - RESOURCE_EXHAUSTED (mô phỏng lần 2)             1.46
+2026-11-23T17:20:45.597+07:00 gemini-3.1-flash-lite  ERROR      0.0 Error code: 429 - RESOURCE_EXHAUSTED (mô phỏng lần 3)             2.99
+2026-11-23T17:20:49.654+07:00 gemini-3.1-flash-lite     OK      2.5                                                   NaN             4.06
+
+Kết quả sau backoff: 'OK' | tổng 11.0s | llm_client: thử tối đa 5 lần, chờ 2^i + random(0-1) giây giữa các lần (1, 2, 4 ... giây)

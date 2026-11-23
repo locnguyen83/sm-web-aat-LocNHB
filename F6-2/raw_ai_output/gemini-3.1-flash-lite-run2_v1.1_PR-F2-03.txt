@@ -1,0 +1,17 @@
+{
+  "missing": [
+    {
+      "req_id": "REQ-SF-03",
+      "reason": "Thiếu ca kiểm thử biên cho giá trị âm (ví dụ: số lượng = -1) để đảm bảo hệ thống xử lý đúng các giá trị nhỏ hơn 1."
+    },
+    {
+      "req_id": "REQ-SF-22",
+      "reason": "Thiếu ca kiểm thử biên cho CVV 5 chữ số (giá trị > 4) để kiểm tra giới hạn trên của định dạng CVV."
+    },
+    {
+      "req_id": "REQ-SF-22",
+      "reason": "Thiếu ca kiểm thử biên cho ngày hết hạn là tháng/năm hiện tại (giá trị biên hợp lệ) để xác nhận hệ thống không chặn nhầm."
+    }
+  ],
+  "unsupported": []
+}

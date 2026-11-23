@@ -1,0 +1,122 @@
+[
+  {
+    "id": "C-01",
+    "req_id": "REQ-SF-01",
+    "condition": "Thêm sản phẩm còn hàng với số lượng N=1",
+    "technique": "EP",
+    "priority": "Cao",
+    "source_quote": "Sản phẩm còn hàng."
+  },
+  {
+    "id": "C-02",
+    "req_id": "REQ-SF-02",
+    "condition": "Thêm sản phẩm hết hàng vào giỏ",
+    "technique": "Error guessing",
+    "priority": "Cao",
+    "source_quote": "Sản phẩm hết hàng không được thêm vào giỏ."
+  },
+  {
+    "id": "C-03",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng = 1 (Biên hợp lệ)",
+    "technique": "BVA",
+    "priority": "Trung bình",
+    "source_quote": "Số lượng mỗi sản phẩm trong giỏ từ 1 đến 10."
+  },
+  {
+    "id": "C-04",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng = 10 (Biên hợp lệ)",
+    "technique": "BVA",
+    "priority": "Trung bình",
+    "source_quote": "Số lượng mỗi sản phẩm trong giỏ từ 1 đến 10."
+  },
+  {
+    "id": "C-05",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng = 0 (Biên không hợp lệ)",
+    "technique": "BVA",
+    "priority": "Cao",
+    "source_quote": "Số lượng < 1 hoặc > 10 không được chấp nhận; hiển thị thông báo lỗi."
+  },
+  {
+    "id": "C-06",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng = 11 (Biên không hợp lệ)",
+    "technique": "BVA",
+    "priority": "Cao",
+    "source_quote": "Số lượng < 1 hoặc > 10 không được chấp nhận; hiển thị thông báo lỗi."
+  },
+  {
+    "id": "C-07",
+    "req_id": "REQ-SF-04",
+    "condition": "Thay đổi số lượng sản phẩm trong giỏ",
+    "technique": "EP",
+    "priority": "Cao",
+    "source_quote": "Thành tiền dòng và tổng giỏ phải được tính toán lại chính xác ngay lập tức sau khi thay đổi."
+  },
+  {
+    "id": "C-08",
+    "req_id": "REQ-SF-07",
+    "condition": "Đăng xuất và đăng nhập lại với tài khoản đã có giỏ hàng",
+    "technique": "State transition",
+    "priority": "Trung bình",
+    "source_quote": "Sau khi đăng xuất và đăng nhập lại, dữ liệu giỏ hàng phải được bảo toàn."
+  },
+  {
+    "id": "C-09",
+    "req_id": "REQ-SF-10",
+    "condition": "Chuyển bước khi chưa hoàn thành bước trước",
+    "technique": "State transition",
+    "priority": "Cao",
+    "source_quote": "Chặn chuyển bước nếu bước hiện tại chưa hợp lệ."
+  },
+  {
+    "id": "C-10",
+    "req_id": "REQ-SF-11",
+    "condition": "Khách chưa đăng nhập truy cập bước địa chỉ",
+    "technique": "State transition",
+    "priority": "Cao",
+    "source_quote": "Tại bước 2 phải hiển thị form đăng nhập hoặc đăng ký."
+  },
+  {
+    "id": "C-11",
+    "req_id": "REQ-SF-12",
+    "condition": "Thiếu trường bắt buộc trong địa chỉ thanh toán",
+    "technique": "Error guessing",
+    "priority": "Cao",
+    "source_quote": "Thiếu bất kỳ trường bắt buộc nào. Hành vi: Không cho phép sang bước 4, hiển thị thông báo lỗi tại trường bị thiếu."
+  },
+  {
+    "id": "C-12",
+    "req_id": "REQ-SF-14",
+    "condition": "Thanh toán thành công",
+    "technique": "EP",
+    "priority": "Cao",
+    "source_quote": "Thanh toán thành công tạo hóa đơn có mã duy nhất và thông báo xác nhận."
+  },
+  {
+    "id": "C-13",
+    "req_id": "REQ-SF-22",
+    "condition": "Số thẻ sai định dạng (không phải 0000-0000-0000-0000)",
+    "technique": "Error guessing",
+    "priority": "Cao",
+    "source_quote": "Sai định dạng/điều kiện thì không thanh toán và hiển thị lỗi."
+  },
+  {
+    "id": "C-14",
+    "req_id": "REQ-SF-22",
+    "condition": "Ngày hết hạn trong quá khứ",
+    "technique": "BVA",
+    "priority": "Cao",
+    "source_quote": "ngày hết hạn (không quá khứ)"
+  },
+  {
+    "id": "C-15",
+    "req_id": "REQ-SF-22",
+    "condition": "CVV có 2 chữ số (không hợp lệ)",
+    "technique": "BVA",
+    "priority": "Cao",
+    "source_quote": "CVV (3-4 chữ số). Hành vi: Sai định dạng/điều kiện thì không thanh toán và hiển thị lỗi."
+  }
+]

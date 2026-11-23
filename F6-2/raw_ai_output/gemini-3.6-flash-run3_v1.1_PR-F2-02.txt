@@ -1,0 +1,204 @@
+```json
+[
+  {
+    "id": "C-01",
+    "req_id": "REQ-SF-01",
+    "condition": "Thêm sản phẩm còn hàng vào giỏ với số lượng hợp lệ (VD: N = 2)",
+    "technique": "EP",
+    "priority": "Cao",
+    "source_quote": "Khi chọn số lượng N và bấm 'Thêm vào giỏ', giỏ hàng tăng thêm N đơn vị và biểu tượng giỏ hàng cập nhật hiển thị số lượng mới."
+  },
+  {
+    "id": "C-02",
+    "req_id": "REQ-SF-02",
+    "condition": "Kiểm tra nút 'Thêm vào giỏ' khi sản phẩm ở trạng thái hết hàng",
+    "technique": "EP",
+    "priority": "Cao",
+    "source_quote": "Nút 'Thêm vào giỏ' bị vô hiệu hóa hoặc hệ thống hiển thị báo lỗi; số lượng trong giỏ hàng giữ nguyên không thay đổi."
+  },
+  {
+    "id": "C-03",
+    "req_id": "REQ-SF-02",
+    "condition": "Thực hiện hành động thêm sản phẩm hết hàng vào giỏ và xác nhận số lượng giỏ hàng giữ nguyên",
+    "technique": "Error guessing",
+    "priority": "Trung bình",
+    "source_quote": "Sản phẩm hết hàng không được thêm vào giỏ."
+  },
+  {
+    "id": "C-04",
+    "req_id": "REQ-SF-03",
+    "condition": "Nhập số lượng sản phẩm bằng 1 (Biên dưới hợp lệ)",
+    "technique": "BVA",
+    "priority": "Cao",
+    "source_quote": "Giá trị biên hợp lệ: Từ 1 đến 10."
+  },
+  {
+    "id": "C-05",
+    "req_id": "REQ-SF-03",
+    "condition": "Nhập số lượng sản phẩm bằng 10 (Biên trên hợp lệ)",
+    "technique": "BVA",
+    "priority": "Cao",
+    "source_quote": "Giá trị biên hợp lệ: Từ 1 đến 10."
+  },
+  {
+    "id": "C-06",
+    "req_id": "REQ-SF-03",
+    "condition": "Nhập số lượng sản phẩm bằng 0 (Biên dưới không hợp lệ)",
+    "technique": "BVA",
+    "priority": "Cao",
+    "source_quote": "Nhập số lượng < 1 hoặc > 10 sẽ không được chấp nhận và hệ thống hiển thị thông báo lỗi."
+  },
+  {
+    "id": "C-07",
+    "req_id": "REQ-SF-03",
+    "condition": "Nhập số lượng sản phẩm bằng 11 (Biên trên không hợp lệ)",
+    "technique": "BVA",
+    "priority": "Cao",
+    "source_quote": "Nhập số lượng < 1 hoặc > 10 sẽ không được chấp nhận và hệ thống hiển thị thông báo lỗi."
+  },
+  {
+    "id": "C-08",
+    "req_id": "REQ-SF-04",
+    "condition": "Thay đổi số lượng sản phẩm trong giỏ và kiểm tra tính toán lại thành tiền, tổng tiền ngay lập tức",
+    "technique": "EP",
+    "priority": "Cao",
+    "source_quote": "Thay đổi số lượng hoặc xóa dòng sản phẩm thì thành tiền của dòng đó và tổng tiền toàn bộ giỏ hàng phải được tính toán và cập nhật lại ngay lập tức một cách chính xác."
+  },
+  {
+    "id": "C-09",
+    "req_id": "REQ-SF-04",
+    "condition": "Xóa một dòng sản phẩm khỏi giỏ hàng và kiểm tra cập nhật tổng tiền",
+    "technique": "EP",
+    "priority": "Cao",
+    "source_quote": "Thay đổi số lượng hoặc xóa dòng sản phẩm thì thành tiền của dòng đó và tổng tiền toàn bộ giỏ hàng phải được tính toán và cập nhật lại ngay lập tức một cách chính xác."
+  },
+  {
+    "id": "C-10",
+    "req_id": "REQ-SF-07",
+    "condition": "Người dùng đã đăng nhập có sản phẩm trong giỏ thực hiện đăng xuất rồi đăng nhập lại",
+    "technique": "State transition",
+    "priority": "Cao",
+    "source_quote": "Sau khi đăng xuất rồi thực hiện đăng nhập lại, dữ liệu và trạng thái giỏ hàng phải được giữ nguyên vẹn."
+  },
+  {
+    "id": "C-11",
+    "req_id": "REQ-SF-10",
+    "condition": "Thực hiện quy trình checkout theo đúng thứ tự 4 bước thành công",
+    "technique": "State transition",
+    "priority": "Cao",
+    "source_quote": "Quy trình trải qua 4 bước theo đúng thứ tự (Giỏ hàng -> Đăng nhập -> Địa chỉ thanh toán -> Phương thức thanh toán)."
+  },
+  {
+    "id": "C-12",
+    "req_id": "REQ-SF-10",
+    "condition": "Cố gắng chuyển sang bước tiếp theo khi thông tin bước hiện tại chưa hợp lệ/chưa hoàn thành",
+    "technique": "State transition",
+    "priority": "Cao",
+    "source_quote": "Không thể chuyển sang bước tiếp theo nếu bước hiện tại chưa hợp lệ."
+  },
+  {
+    "id": "C-13",
+    "req_id": "REQ-SF-11",
+    "condition": "Khách chưa đăng nhập thực hiện checkout và hệ thống hiển thị form đăng nhập/đăng ký tại bước 2",
+    "technique": "Decision table",
+    "priority": "Cao",
+    "source_quote": "Tại bước 2 của quy trình checkout, hệ thống bắt buộc hiển thị form đăng nhập/đăng ký trước khi cho phép chuyển sang bước nhập địa chỉ."
+  },
+  {
+    "id": "C-14",
+    "req_id": "REQ-SF-11",
+    "condition": "Khách chưa đăng nhập cố tình bỏ qua đăng nhập/đăng ký tại bước 2 để vào bước nhập địa chỉ",
+    "technique": "Error guessing",
+    "priority": "Trung bình",
+    "source_quote": "Khách chưa đăng nhập phải đăng nhập hoặc đăng ký trước khi nhập địa chỉ."
+  },
+  {
+    "id": "C-15",
+    "req_id": "REQ-SF-12",
+    "condition": "Nhập đầy đủ thông tin hợp lệ ở tất cả các trường bắt buộc (Địa chỉ, thành phố, tỉnh/bang, quốc gia, mã bưu chính)",
+    "technique": "EP",
+    "priority": "Cao",
+    "source_quote": "Các trường bắt buộc: Địa chỉ, thành phố, tỉnh/bang, quốc gia, mã bưu chính."
+  },
+  {
+    "id": "C-16",
+    "req_id": "REQ-SF-12",
+    "condition": "Để trống một hoặc nhiều trường bắt buộc khi nhập địa chỉ thanh toán",
+    "technique": "EP",
+    "priority": "Cao",
+    "source_quote": "Thiếu bất kỳ trường nào trong các trường bắt buộc thì không được chuyển sang bước 4 và phải hiển thị thông báo lỗi ngay tại trường bị thiếu."
+  },
+  {
+    "id": "C-17",
+    "req_id": "REQ-SF-14",
+    "condition": "Thanh toán thành công và kiểm tra hóa đơn được tạo có mã duy nhất, hiển thị xác nhận và có trong mục Hóa đơn",
+    "technique": "EP",
+    "priority": "Cao",
+    "source_quote": "Hệ thống tạo hóa đơn có mã duy nhất (không trùng lặp), hiển thị thông báo xác nhận kèm mã hóa đơn cho khách hàng, và hiển thị hóa đơn đó trong mục Hóa đơn của tài khoản."
+  },
+  {
+    "id": "C-18",
+    "req_id": "REQ-SF-22",
+    "condition": "Nhập thông tin thẻ tín dụng hợp lệ (Số thẻ đúng dạng 0000-0000-0000-0000, MM/YYYY ở hiện tại/tương lai, CVV 3-4 chữ số, Tên chủ thẻ đầy đủ)",
+    "technique": "Pairwise",
+    "priority": "Cao",
+    "source_quote": "Định dạng hợp lệ: Số thẻ theo mẫu 0000-0000-0000-0000; Ngày hết hạn theo mẫu MM/YYYY và thời gian phải ở hiện tại hoặc tương lai (không ở quá khứ); CVV từ 3 đến 4 chữ số; Tên chủ thẻ phải có."
+  },
+  {
+    "id": "C-19",
+    "req_id": "REQ-SF-22",
+    "condition": "Nhập CVV có 3 chữ số (Biên dưới hợp lệ)",
+    "technique": "BVA",
+    "priority": "Trung bình",
+    "source_quote": "CVV từ 3 đến 4 chữ số"
+  },
+  {
+    "id": "C-20",
+    "req_id": "REQ-SF-22",
+    "condition": "Nhập CVV có 4 chữ số (Biên trên hợp lệ)",
+    "technique": "BVA",
+    "priority": "Trung bình",
+    "source_quote": "CVV từ 3 đến 4 chữ số"
+  },
+  {
+    "id": "C-21",
+    "req_id": "REQ-SF-22",
+    "condition": "Nhập CVV có 2 chữ số (Biên dưới không hợp lệ)",
+    "technique": "BVA",
+    "priority": "Cao",
+    "source_quote": "Trường nào vi phạm quy tắc/định dạng sẽ không thể thanh toán và hệ thống hiển thị thông báo lỗi tương ứng."
+  },
+  {
+    "id": "C-22",
+    "req_id": "REQ-SF-22",
+    "condition": "Nhập CVV có 5 chữ số (Biên trên không hợp lệ)",
+    "technique": "BVA",
+    "priority": "Cao",
+    "source_quote": "Trường nào vi phạm quy tắc/định dạng sẽ không thể thanh toán và hệ thống hiển thị thông báo lỗi tương ứng."
+  },
+  {
+    "id": "C-23",
+    "req_id": "REQ-SF-22",
+    "condition": "Nhập ngày hết hạn thẻ ở quá khứ (VD: MM/YYYY là 01/2020)",
+    "technique": "EP",
+    "priority": "Cao",
+    "source_quote": "Ngày hết hạn theo mẫu MM/YYYY và thời gian phải ở hiện tại hoặc tương lai (không ở quá khứ)"
+  },
+  {
+    "id": "C-24",
+    "req_id": "REQ-SF-22",
+    "condition": "Nhập số thẻ sai định dạng (VD: không có dấu gạch ngang hoặc không đủ 16 chữ số)",
+    "technique": "EP",
+    "priority": "Cao",
+    "source_quote": "Số thẻ theo mẫu 0000-0000-0000-0000"
+  },
+  {
+    "id": "C-25",
+    "req_id": "REQ-SF-22",
+    "condition": "Thanh toán với trường Tên chủ thẻ để trống",
+    "technique": "EP",
+    "priority": "Cao",
+    "source_quote": "Trường nào vi phạm quy tắc/định dạng sẽ không thể thanh toán và hệ thống hiển thị thông báo lỗi tương ứng."
+  }
+]
+```

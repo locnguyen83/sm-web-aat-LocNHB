@@ -1,0 +1,15 @@
+```json
+{
+  "missing": [
+    {
+      "req_id": "REQ-SF-22",
+      "reason": "Thiếu ca kiểm thử hợp lệ (positive test case) cho thông tin thẻ tín dụng hợp lệ (Số thẻ đúng định dạng 0000-0000-0000-0000, ngày hết hạn MM/YYYY ở hiện tại/tương lai, CVV 3-4 chữ số, có tên chủ thẻ) để đảm bảo thanh toán thành công."
+    },
+    {
+      "req_id": "REQ-SF-22",
+      "reason": "Thiếu ca âm/kiểm tra lỗi khi trường Tên chủ thẻ bị bỏ trống hoặc không hợp lệ."
+    }
+  ],
+  "unsupported": []
+}
+```
