@@ -1,0 +1,46 @@
+[
+  {
+    "risk_id": "AIR-01",
+    "description": "Mâu thuẫn logic giữa REQ-SF-03 (giới hạn 10 sản phẩm) và REQ-SF-06 (giảm giá khi mua từ 20 sản phẩm), khiến tính năng giảm giá sỉ không thể thực hiện.",
+    "likelihood": 3,
+    "likelihood_reason": "Mâu thuẫn trực tiếp trong tài liệu yêu cầu, chắc chắn xảy ra khi thực thi.",
+    "impact": 3,
+    "impact_reason": "Tính năng giảm giá sỉ (REQ-SF-06) hoàn toàn không thể sử dụng được, gây mất quyền lợi khách hàng và sai lệch nghiệp vụ.",
+    "score": 9,
+    "req_ids": ["REQ-SF-03", "REQ-SF-06"],
+    "test_approach": "Kiểm thử phân tích tài liệu (Static Testing) để yêu cầu làm rõ giới hạn số lượng trước khi thực hiện test case."
+  },
+  {
+    "risk_id": "AIR-02",
+    "description": "Sai lệch mức phí vận chuyển và điều kiện miễn phí giữa SRS (REQ-SF-15) và KB-02, dẫn đến tính sai tiền thanh toán.",
+    "likelihood": 3,
+    "likelihood_reason": "Có sự xung đột rõ ràng giữa tài liệu SRS và KB-02 đã được xác nhận tại RV-01 và RV-05.",
+    "impact": 3,
+    "impact_reason": "Ảnh hưởng trực tiếp đến tài chính của khách hàng và doanh nghiệp, gây tranh chấp khi thanh toán.",
+    "score": 9,
+    "req_ids": ["REQ-SF-15"],
+    "test_approach": "Kiểm thử dựa trên dữ liệu (Data-driven testing) với các kịch bản biên 300k và 500k để xác định logic thực tế cần áp dụng."
+  },
+  {
+    "risk_id": "AIR-03",
+    "description": "Thiếu định nghĩa rõ ràng về 'tổng tiền' trong REQ-SF-04, gây mơ hồ khi tính toán giá trị giỏ hàng có áp dụng giảm giá sỉ.",
+    "likelihood": 2,
+    "likelihood_reason": "Thuật ngữ không đồng nhất giữa mục 2 (định nghĩa) và REQ-SF-04, dễ dẫn đến sai sót khi lập trình.",
+    "impact": 2,
+    "impact_reason": "Sai lệch kết quả tính toán tổng tiền trên giao diện giỏ hàng, gây trải nghiệm xấu cho người dùng.",
+    "score": 4,
+    "req_ids": ["REQ-SF-04", "REQ-SF-06"],
+    "test_approach": "Xây dựng ma trận kiểm thử (Traceability Matrix) kết hợp tính toán thủ công cho các kịch bản có và không có giảm giá sỉ."
+  },
+  {
+    "risk_id": "AIR-04",
+    "description": "Không thể kiểm chứng các yêu cầu định tính (REQ-SF-05, REQ-SF-16) do thiếu tiêu chí chấp nhận (oracle).",
+    "likelihood": 3,
+    "likelihood_reason": "Tài liệu hoàn toàn thiếu tiêu chí đo lường (threshold) cho các yêu cầu này.",
+    "impact": 1,
+    "impact_reason": "Khó khăn trong việc đánh giá đạt/không đạt, nhưng không gây lỗi nghiêm trọng về logic nghiệp vụ.",
+    "score": 3,
+    "req_ids": ["REQ-SF-05", "REQ-SF-16"],
+    "test_approach": "Yêu cầu bổ sung tiêu chí chấp nhận (ví dụ: thời gian phản hồi < 2s cho 'nhanh') trước khi thiết kế test case."
+  }
+]

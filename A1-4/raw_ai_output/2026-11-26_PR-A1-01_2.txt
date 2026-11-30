@@ -1,0 +1,42 @@
+[
+  {
+    "issue_id": "AI2-01",
+    "req_id": "REQ-SF-15",
+    "issue_type": "Mau thuan",
+    "srs_quote": "miễn phí vận chuyển cho đơn từ 300.000đ",
+    "cross_check_source": "KB-02 mục 3",
+    "reason": "REQ-SF-15 quy định miễn phí cho đơn từ 300.000đ, trong khi KB-02 quy định từ 500.000đ.",
+    "clarification_question_to_BA": "Mức giá trị đơn hàng để được miễn phí vận chuyển là bao nhiêu (300.000đ hay 500.000đ)?",
+    "severity": "Critical"
+  },
+  {
+    "issue_id": "AI2-02",
+    "req_id": "REQ-SF-15",
+    "issue_type": "Thieu",
+    "srs_quote": "Phí vận chuyển: 25.000đ nội thành, 35.000đ tỉnh khác",
+    "cross_check_source": "KB-02 mục 2 và 4",
+    "reason": "REQ-SF-15 thiếu quy định về phụ phí hàng cồng kềnh trên 30kg (100.000đ) theo chính sách vận chuyển.",
+    "clarification_question_to_BA": "Có cần bổ sung logic tính phụ phí hàng cồng kềnh vào quy trình thanh toán không?",
+    "severity": "Major"
+  },
+  {
+    "issue_id": "AI2-03",
+    "req_id": "REQ-SF-16",
+    "issue_type": "Khong kiem thu duoc",
+    "srs_quote": "Giao diện thanh toán thân thiện với người dùng.",
+    "cross_check_source": "SRS mục 3.2",
+    "reason": "Cụm từ 'thân thiện với người dùng' là định tính, không có tiêu chí đo lường cụ thể để xác định đạt hay không đạt.",
+    "clarification_question_to_BA": "Tiêu chí cụ thể nào để xác định giao diện là 'thân thiện'? (Ví dụ: tuân thủ nguyên tắc thiết kế nào hoặc có tài liệu UI/UX hướng dẫn không?)",
+    "severity": "Minor"
+  },
+  {
+    "issue_id": "AI2-04",
+    "req_id": "REQ-SF-15",
+    "issue_type": "Thieu",
+    "srs_quote": "miễn phí vận chuyển cho đơn từ 300.000đ",
+    "cross_check_source": "KB-02 mục 3",
+    "reason": "REQ-SF-15 không làm rõ việc tính miễn phí vận chuyển dựa trên giá trị hàng sau khi áp dụng mã giảm giá như quy định tại KB-02.",
+    "clarification_question_to_BA": "Việc tính miễn phí vận chuyển có cần trừ mã giảm giá trước khi xét ngưỡng giá trị đơn hàng không?",
+    "severity": "Major"
+  }
+]

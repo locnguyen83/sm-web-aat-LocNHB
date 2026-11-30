@@ -1,0 +1,42 @@
+[
+  {
+    "issue_id": "AI1-01",
+    "req_id": "REQ-SF-03",
+    "issue_type": "Mau thuan",
+    "srs_quote": "Số lượng mỗi sản phẩm trong giỏ từ 1 đến 10.",
+    "cross_check_source": "SRS mục 3.1, REQ-SF-06",
+    "reason": "REQ-SF-03 giới hạn số lượng tối đa là 10, trong khi REQ-SF-06 lại quy định điều kiện giảm giá cho số lượng từ 20 trở lên.",
+    "clarification_question_to_BA": "Giới hạn số lượng tối đa trong giỏ là 10 hay lớn hơn? Nếu là 10 thì làm sao để đạt điều kiện giảm giá ở REQ-SF-06?",
+    "severity": "Critical"
+  },
+  {
+    "issue_id": "AI1-02",
+    "req_id": "REQ-SF-05",
+    "issue_type": "Khong kiem thu duoc",
+    "srs_quote": "Giỏ hàng hiển thị nhanh.",
+    "cross_check_source": "SRS mục 3.1, REQ-SF-05",
+    "reason": "Thuật ngữ 'hiển thị nhanh' không có định nghĩa kỹ thuật hoặc tiêu chí đo lường cụ thể (ví dụ: thời gian phản hồi dưới bao nhiêu giây).",
+    "clarification_question_to_BA": "Tiêu chí cụ thể để xác định thế nào là 'hiển thị nhanh' (ví dụ: thời gian tải trang hoặc thời gian phản hồi của popup giỏ hàng)?",
+    "severity": "Minor"
+  },
+  {
+    "issue_id": "AI1-03",
+    "req_id": "REQ-SF-05",
+    "issue_type": "Thieu",
+    "srs_quote": "Giỏ hàng hiển thị nhanh.",
+    "cross_check_source": "SRS mục 3.1, REQ-SF-05",
+    "reason": "Yêu cầu thiếu Tiêu chí chấp nhận (Given/When/Then) để kiểm thử.",
+    "clarification_question_to_BA": "Vui lòng cung cấp kịch bản kiểm thử (Given/When/Then) cho yêu cầu này.",
+    "severity": "Minor"
+  },
+  {
+    "issue_id": "AI1-04",
+    "req_id": "REQ-SF-04",
+    "issue_type": "Mo ho",
+    "srs_quote": "tổng tiền cập nhật ngay",
+    "cross_check_source": "SRS mục 2",
+    "reason": "Cụm từ 'tổng tiền' chưa rõ ràng, có thể hiểu là 'Giá trị hàng' (chưa gồm phí vận chuyển) hoặc tổng tiền cuối cùng sau khi áp dụng giảm giá (nếu có).",
+    "clarification_question_to_BA": "'Tổng tiền' ở đây có bao gồm các khoản giảm giá từ REQ-SF-06 hay chỉ là tổng giá trị hàng hóa?",
+    "severity": "Major"
+  }
+]
