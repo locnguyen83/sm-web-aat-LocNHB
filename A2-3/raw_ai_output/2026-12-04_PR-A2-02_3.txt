@@ -1,0 +1,245 @@
+[
+  {
+    "condition_id": "BVA2-01",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm = 0",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "BVA2-02",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm = 1",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "BVA2-03",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm = 10",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "BVA2-04",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm = 11",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "BVA2-05",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm = 19",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "BVA2-06",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm = 20",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "BVA2-07",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm = 100",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "BVA2-08",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm = 101",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "BVA2-09",
+    "req_id": "REQ-SF-06",
+    "condition": "Số lượng sản phẩm = 19",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Trung bình",
+    "source": "SRS 3.1 REQ-SF-06",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "BVA2-10",
+    "req_id": "REQ-SF-06",
+    "condition": "Số lượng sản phẩm = 20",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Trung bình",
+    "source": "SRS 3.1 REQ-SF-06",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "BVA2-11",
+    "req_id": "REQ-SF-21",
+    "condition": "Giá trị đơn hàng = 5.000.000đ",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "KB-03 mục 2",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA2-12",
+    "req_id": "REQ-SF-21",
+    "condition": "Giá trị đơn hàng = 5.000.001đ",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "KB-03 mục 2",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA2-13",
+    "req_id": "REQ-SF-22",
+    "condition": "CVV = 2 chữ số",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.3 REQ-SF-22",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA2-14",
+    "req_id": "REQ-SF-22",
+    "condition": "CVV = 3 chữ số",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.3 REQ-SF-22",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA2-15",
+    "req_id": "REQ-SF-22",
+    "condition": "CVV = 4 chữ số",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.3 REQ-SF-22",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA2-16",
+    "req_id": "REQ-SF-22",
+    "condition": "CVV = 5 chữ số",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.3 REQ-SF-22",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA2-17",
+    "req_id": "REQ-SF-23",
+    "condition": "Giá trị đơn hàng = 2.999.999đ",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "KB-03 mục 3",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA2-18",
+    "req_id": "REQ-SF-23",
+    "condition": "Giá trị đơn hàng = 3.000.000đ",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "KB-03 mục 3",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA2-19",
+    "req_id": "REQ-SF-24",
+    "condition": "Độ dài mã thẻ quà tặng = 15 ký tự",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "KB-03 mục 4",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA2-20",
+    "req_id": "REQ-SF-24",
+    "condition": "Độ dài mã thẻ quà tặng = 16 ký tự",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "KB-03 mục 4",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA2-21",
+    "req_id": "REQ-SF-24",
+    "condition": "Độ dài mã thẻ quà tặng = 17 ký tự",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "KB-03 mục 4",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA2-22",
+    "req_id": "REQ-SF-32",
+    "condition": "Độ dài mật khẩu = 7 ký tự",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Trung bình",
+    "source": "SRS 3.4 REQ-SF-32",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA2-23",
+    "req_id": "REQ-SF-32",
+    "condition": "Độ dài mật khẩu = 8 ký tự",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Trung bình",
+    "source": "SRS 3.4 REQ-SF-32",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA2-24",
+    "req_id": "REQ-SF-15",
+    "condition": "Giá trị hàng = 499.999đ",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 3",
+    "notes": "BA answer RV-01"
+  },
+  {
+    "condition_id": "BVA2-25",
+    "req_id": "REQ-SF-15",
+    "condition": "Giá trị hàng = 500.000đ",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 3",
+    "notes": "BA answer RV-01"
+  },
+  {
+    "condition_id": "BVA2-26",
+    "req_id": "KB-02 mục 4",
+    "condition": "Khối lượng kiện = 30 kg",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "—",
+    "source": "KB-02 mục 4",
+    "notes": "BA answer RV-05"
+  },
+  {
+    "condition_id": "BVA2-27",
+    "req_id": "KB-02 mục 4",
+    "condition": "Khối lượng kiện = 30.1 kg",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "—",
+    "source": "KB-02 mục 4",
+    "notes": "BA answer RV-05"
+  }
+]

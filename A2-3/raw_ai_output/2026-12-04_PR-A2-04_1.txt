@@ -1,0 +1,92 @@
+[
+  {
+    "condition_id": "ST-01",
+    "req_id": "REQ-SF-10",
+    "condition": "Chuyển từ trạng thái Giỏ hàng sang Đăng nhập (khi chưa đăng nhập)",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-10",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST-02",
+    "req_id": "REQ-SF-10",
+    "condition": "Chuyển từ trạng thái Đăng nhập sang Địa chỉ thanh toán (khi đã xác thực)",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-10",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST-03",
+    "req_id": "REQ-SF-10",
+    "condition": "Chuyển từ trạng thái Địa chỉ thanh toán sang Phương thức thanh toán (khi địa chỉ hợp lệ)",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-10",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST-04",
+    "req_id": "REQ-SF-10",
+    "condition": "Chuyển từ trạng thái Phương thức thanh toán sang Đơn hàng (khi thanh toán thành công)",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-10",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST-05",
+    "req_id": "REQ-SF-10",
+    "condition": "Chặn chuyển từ trạng thái Giỏ hàng sang Địa chỉ thanh toán khi chưa qua bước Đăng nhập",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-10",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST-06",
+    "req_id": "KB-02",
+    "condition": "Chuyển từ trạng thái Chờ xử lý sang Đang giao",
+    "technique": "State Transition",
+    "priority": "—",
+    "source": "KB-02 mục 7",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST-07",
+    "req_id": "KB-02",
+    "condition": "Chuyển từ trạng thái Đang giao sang Đã giao",
+    "technique": "State Transition",
+    "priority": "—",
+    "source": "KB-02 mục 7",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST-08",
+    "req_id": "KB-02",
+    "condition": "Chuyển từ trạng thái Chờ xử lý sang Đã hủy",
+    "technique": "State Transition",
+    "priority": "—",
+    "source": "KB-02 mục 7",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST-09",
+    "req_id": "KB-02",
+    "condition": "Chặn chuyển từ trạng thái Đang giao sang Đã hủy",
+    "technique": "State Transition",
+    "priority": "—",
+    "source": "KB-02 mục 5",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST-10",
+    "req_id": "REQ-SF-07",
+    "condition": "Chuyển từ trạng thái Đăng nhập sang Đăng xuất (giỏ hàng được giữ lại)",
+    "technique": "State Transition",
+    "priority": "Thấp",
+    "source": "SRS 3.1 REQ-SF-07",
+    "notes": ""
+  }
+]

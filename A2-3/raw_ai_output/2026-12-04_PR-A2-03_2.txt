@@ -1,0 +1,119 @@
+[
+  {
+    "condition_id": "DT01-01",
+    "req_id": "REQ-SF-01",
+    "condition": "Sản phẩm còn hàng, chọn số lượng N (1 <= N <= 10)",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-01",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT02-01",
+    "req_id": "REQ-SF-02",
+    "condition": "Sản phẩm hiển thị trạng thái Hết hàng",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-02",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT04-01",
+    "req_id": "REQ-SF-04",
+    "condition": "Thay đổi số lượng dòng sản phẩm hợp lệ (1-10 hoặc 20-100)",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-04",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "DT04-02",
+    "req_id": "REQ-SF-04",
+    "condition": "Xóa dòng sản phẩm khỏi giỏ hàng",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-04",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT11-01",
+    "req_id": "REQ-SF-11",
+    "condition": "Khách chưa đăng nhập truy cập bước 2 (Đăng nhập/Đăng ký)",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-11",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT13-01",
+    "req_id": "REQ-SF-13",
+    "condition": "Chọn phương thức thanh toán: Chuyển khoản",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-13",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT13-02",
+    "req_id": "REQ-SF-13",
+    "condition": "Chọn phương thức thanh toán: COD",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-13",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT13-03",
+    "req_id": "REQ-SF-13",
+    "condition": "Chọn phương thức thanh toán: Thẻ tín dụng",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-13",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT13-04",
+    "req_id": "REQ-SF-13",
+    "condition": "Chọn phương thức thanh toán: Mua trước trả sau",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-13",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT13-05",
+    "req_id": "REQ-SF-13",
+    "condition": "Chọn phương thức thanh toán: Thẻ quà tặng",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-13",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT14-01",
+    "req_id": "REQ-SF-14",
+    "condition": "Thanh toán thành công",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-14",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT30-01",
+    "req_id": "REQ-SF-30",
+    "condition": "Khách đã đăng nhập xem danh sách hóa đơn của chính mình",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.4 REQ-SF-30",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT30-02",
+    "req_id": "REQ-SF-30",
+    "condition": "Khách đã đăng nhập xem chi tiết hóa đơn của chính mình",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.4 REQ-SF-30",
+    "notes": ""
+  }
+]

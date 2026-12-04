@@ -1,0 +1,128 @@
+[
+  {
+    "condition_id": "DT2-01",
+    "req_id": "REQ-SF-06",
+    "condition": "Luật R1: Số lượng dòng < 20, Loại sản phẩm = Thường",
+    "technique": "Decision Table",
+    "priority": "Trung bình",
+    "source": "SRS 3.1 REQ-SF-06",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT2-02",
+    "req_id": "REQ-SF-06",
+    "condition": "Luật R2: Số lượng dòng >= 20, Loại sản phẩm = Thường",
+    "technique": "Decision Table",
+    "priority": "Trung bình",
+    "source": "SRS 3.1 REQ-SF-06",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT2-03",
+    "req_id": "REQ-SF-15",
+    "condition": "Luật R1: Giá trị hàng sau giảm giá < 500.000đ, Thành viên = Thường",
+    "technique": "Decision Table",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 3, BA answer RV-01",
+    "notes": "BA answer RV-01"
+  },
+  {
+    "condition_id": "DT2-04",
+    "req_id": "REQ-SF-15",
+    "condition": "Luật R2: Giá trị hàng sau giảm giá >= 500.000đ, Thành viên = Thường",
+    "technique": "Decision Table",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 3, BA answer RV-01",
+    "notes": "BA answer RV-01"
+  },
+  {
+    "condition_id": "DT2-05",
+    "req_id": "REQ-SF-15",
+    "condition": "Luật R3: Giá trị hàng sau giảm giá < 500.000đ, Thành viên = Vàng",
+    "technique": "Decision Table",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 3, BA answer RV-01",
+    "notes": "BA answer RV-01"
+  },
+  {
+    "condition_id": "DT2-06",
+    "req_id": "REQ-SF-15",
+    "condition": "Luật R4: Giá trị hàng sau giảm giá >= 500.000đ, Thành viên = Vàng",
+    "technique": "Decision Table",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 3, BA answer RV-01",
+    "notes": "BA answer RV-01"
+  },
+  {
+    "condition_id": "DT2-07",
+    "req_id": "REQ-SF-15",
+    "condition": "Luật R5: Đơn có hàng cồng kềnh = Có, Đơn đạt ngưỡng miễn phí = Có",
+    "technique": "Decision Table",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 4, BA answer RV-05",
+    "notes": "BA answer RV-05"
+  },
+  {
+    "condition_id": "DT2-08",
+    "req_id": "REQ-SF-15",
+    "condition": "Luật R6: Đơn có hàng cồng kềnh = Không, Đơn đạt ngưỡng miễn phí = Có",
+    "technique": "Decision Table",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 4, BA answer RV-05",
+    "notes": "BA answer RV-05"
+  },
+  {
+    "condition_id": "DT2-09",
+    "req_id": "REQ-SF-21",
+    "condition": "Luật R1: Tổng thanh toán <= 5.000.000đ, Trạng thái khóa COD = Chưa bị khóa",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "KB-03 mục 2",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT2-10",
+    "req_id": "REQ-SF-21",
+    "condition": "Luật R2: Tổng thanh toán > 5.000.000đ, Trạng thái khóa COD = Chưa bị khóa",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "KB-03 mục 2",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT2-11",
+    "req_id": "REQ-SF-21",
+    "condition": "Luật R3: Tổng thanh toán <= 5.000.000đ, Trạng thái khóa COD = Đang bị khóa",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "KB-03 mục 2",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT2-12",
+    "req_id": "REQ-SF-23",
+    "condition": "Luật R1: Giá trị đơn >= 3.000.000đ, Kỳ hạn = 3 hoặc 6 tháng",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "KB-03 mục 3",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT2-13",
+    "req_id": "REQ-SF-23",
+    "condition": "Luật R2: Giá trị đơn >= 3.000.000đ, Kỳ hạn = 9 hoặc 12 tháng",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "KB-03 mục 3",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT2-14",
+    "req_id": "REQ-SF-23",
+    "condition": "Luật R3: Giá trị đơn < 3.000.000đ, Kỳ hạn = Bất kỳ",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "KB-03 mục 3",
+    "notes": ""
+  }
+]

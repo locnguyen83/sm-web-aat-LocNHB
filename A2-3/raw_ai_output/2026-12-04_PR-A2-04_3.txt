@@ -1,0 +1,92 @@
+[
+  {
+    "condition_id": "ST2-01",
+    "req_id": "REQ-SF-10",
+    "condition": "Trạng thái nguồn: Giỏ hàng, Sự kiện: Chuyển sang Đăng nhập, Trạng thái đích: Đăng nhập",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-10",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST2-02",
+    "req_id": "REQ-SF-10",
+    "condition": "Trạng thái nguồn: Đăng nhập, Sự kiện: Chuyển sang Địa chỉ thanh toán, Trạng thái đích: Địa chỉ thanh toán",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-10",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST2-03",
+    "req_id": "REQ-SF-10",
+    "condition": "Trạng thái nguồn: Địa chỉ thanh toán, Sự kiện: Chuyển sang Phương thức thanh toán, Trạng thái đích: Phương thức thanh toán",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-10",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST2-04",
+    "req_id": "REQ-SF-10",
+    "condition": "Trạng thái nguồn: Giỏ hàng, Sự kiện: Bỏ qua Đăng nhập/Địa chỉ, Trạng thái đích: Bị chặn (không thể sang Phương thức thanh toán)",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-10",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST2-05",
+    "req_id": "REQ-SF-11",
+    "condition": "Trạng thái nguồn: Chưa đăng nhập, Sự kiện: Truy cập bước Địa chỉ thanh toán, Trạng thái đích: Form đăng nhập/đăng ký",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-11",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST2-06",
+    "req_id": "REQ-SF-12",
+    "condition": "Trạng thái nguồn: Địa chỉ thanh toán (thiếu trường bắt buộc), Sự kiện: Bấm tiếp tục sang bước 4, Trạng thái đích: Bị chặn (hiển thị lỗi tại trường)",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-12",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST2-07",
+    "req_id": "REQ-SF-07",
+    "condition": "Trạng thái nguồn: Đăng nhập (có giỏ), Sự kiện: Đăng xuất, Trạng thái đích: Đăng xuất (giỏ hàng được lưu)",
+    "technique": "State Transition",
+    "priority": "Thấp",
+    "source": "SRS 3.1 REQ-SF-07",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST2-08",
+    "req_id": "REQ-SF-07",
+    "condition": "Trạng thái nguồn: Đăng xuất (giỏ hàng đã lưu), Sự kiện: Đăng nhập lại, Trạng thái đích: Đăng nhập (giỏ hàng còn nguyên)",
+    "technique": "State Transition",
+    "priority": "Thấp",
+    "source": "SRS 3.1 REQ-SF-07",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST2-09",
+    "req_id": "REQ-SF-03",
+    "condition": "Trạng thái nguồn: Giỏ hàng (số lượng 1-10), Sự kiện: Nhập số lượng 11-19, Trạng thái đích: Bị chặn (không hợp lệ)",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "ST2-10",
+    "req_id": "REQ-SF-03",
+    "condition": "Trạng thái nguồn: Giỏ hàng (số lượng 1-10), Sự kiện: Nhập số lượng 20-100, Trạng thái đích: Chuyển sang chế độ mua sỉ",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  }
+]

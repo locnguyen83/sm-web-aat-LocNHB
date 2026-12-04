@@ -1,0 +1,110 @@
+[
+  {
+    "condition_id": "EP01-01",
+    "req_id": "REQ-SF-01",
+    "condition": "Thêm sản phẩm còn hàng vào giỏ với số lượng hợp lệ (1-10)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-01",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP01-02",
+    "req_id": "REQ-SF-01",
+    "condition": "Thêm sản phẩm còn hàng vào giỏ với số lượng sỉ hợp lệ (20-100)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "BA answer RV-02",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "EP02-01",
+    "req_id": "REQ-SF-02",
+    "condition": "Thêm sản phẩm có trạng thái còn hàng vào giỏ",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-02",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP02-02",
+    "req_id": "REQ-SF-02",
+    "condition": "Thêm sản phẩm có trạng thái hết hàng vào giỏ",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-02",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP04-01",
+    "req_id": "REQ-SF-04",
+    "condition": "Thay đổi số lượng sản phẩm trong giỏ (hợp lệ)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-04",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP04-02",
+    "req_id": "REQ-SF-04",
+    "condition": "Xóa dòng sản phẩm khỏi giỏ",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-04",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP11-01",
+    "req_id": "REQ-SF-11",
+    "condition": "Khách đã đăng nhập truy cập bước địa chỉ thanh toán",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-11",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP11-02",
+    "req_id": "REQ-SF-11",
+    "condition": "Khách chưa đăng nhập truy cập bước địa chỉ thanh toán",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-11",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP13-01",
+    "req_id": "REQ-SF-13",
+    "condition": "Chọn phương thức thanh toán hợp lệ (Chuyển khoản, COD, Thẻ tín dụng, Mua trước trả sau, Thẻ quà tặng)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-13",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP14-01",
+    "req_id": "REQ-SF-14",
+    "condition": "Thanh toán đơn hàng thành công",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-14",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP30-01",
+    "req_id": "REQ-SF-30",
+    "condition": "Khách hàng truy cập danh sách hóa đơn của chính mình",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.4 REQ-SF-30",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP30-02",
+    "req_id": "REQ-SF-30",
+    "condition": "Khách hàng truy cập chi tiết hóa đơn của chính mình",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.4 REQ-SF-30",
+    "notes": ""
+  }
+]

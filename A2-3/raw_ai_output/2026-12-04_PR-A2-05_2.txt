@@ -1,0 +1,110 @@
+[
+  {
+    "condition_id": "PW11-01",
+    "req_id": "REQ-SF-01",
+    "condition": "(Trạng thái sản phẩm=Còn hàng, Số lượng chọn=1)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-01",
+    "notes": ""
+  },
+  {
+    "condition_id": "PW11-02",
+    "req_id": "REQ-SF-01",
+    "condition": "(Trạng thái sản phẩm=Còn hàng, Số lượng chọn=10)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-01",
+    "notes": ""
+  },
+  {
+    "condition_id": "PW11-03",
+    "req_id": "REQ-SF-02",
+    "condition": "(Trạng thái sản phẩm=Hết hàng, Thao tác=Thêm vào giỏ)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-02",
+    "notes": ""
+  },
+  {
+    "condition_id": "PW11-04",
+    "req_id": "REQ-SF-04",
+    "condition": "(Thao tác=Thay đổi số lượng, Loại sản phẩm=Thường)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-04",
+    "notes": "BA answer RV-06"
+  },
+  {
+    "condition_id": "PW11-05",
+    "req_id": "REQ-SF-04",
+    "condition": "(Thao tác=Xóa dòng, Loại sản phẩm=Sỉ)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-04",
+    "notes": "BA answer RV-06"
+  },
+  {
+    "condition_id": "PW11-06",
+    "req_id": "REQ-SF-11",
+    "condition": "(Trạng thái đăng nhập=Chưa đăng nhập, Bước hiện tại=Bước 2)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-11",
+    "notes": ""
+  },
+  {
+    "condition_id": "PW11-07",
+    "req_id": "REQ-SF-13",
+    "condition": "(Phương thức thanh toán=Chuyển khoản, Yêu cầu=Hiển thị trường)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-13",
+    "notes": ""
+  },
+  {
+    "condition_id": "PW11-08",
+    "req_id": "REQ-SF-13",
+    "condition": "(Phương thức thanh toán=COD, Yêu cầu=Hiển thị trường)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-13",
+    "notes": ""
+  },
+  {
+    "condition_id": "PW11-09",
+    "req_id": "REQ-SF-13",
+    "condition": "(Phương thức thanh toán=Thẻ tín dụng, Yêu cầu=Hiển thị trường)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-13",
+    "notes": ""
+  },
+  {
+    "condition_id": "PW11-10",
+    "req_id": "REQ-SF-14",
+    "condition": "(Kết quả thanh toán=Thành công, Hiển thị=Mã hóa đơn)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-14",
+    "notes": ""
+  },
+  {
+    "condition_id": "PW11-11",
+    "req_id": "REQ-SF-30",
+    "condition": "(Loại người dùng=Khách đã đăng nhập, Hành động=Xem danh sách hóa đơn)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "SRS 3.4 REQ-SF-30",
+    "notes": ""
+  },
+  {
+    "condition_id": "PW11-12",
+    "req_id": "REQ-SF-30",
+    "condition": "(Loại người dùng=Khách đã đăng nhập, Hành động=Xem chi tiết hóa đơn)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "SRS 3.4 REQ-SF-30",
+    "notes": ""
+  }
+]

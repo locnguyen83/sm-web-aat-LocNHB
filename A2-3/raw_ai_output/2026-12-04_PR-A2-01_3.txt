@@ -1,0 +1,137 @@
+[
+  {
+    "condition_id": "EP2-01",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm hợp lệ (1-10)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "EP2-02",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm không hợp lệ (nhỏ hơn 1)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "EP2-03",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm không hợp lệ (11-19)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "EP2-04",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm hợp lệ cho mua sỉ (20-100)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "EP2-05",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm không hợp lệ (lớn hơn 100)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "EP2-06",
+    "req_id": "REQ-SF-20",
+    "condition": "Số tài khoản chứa ký tự chữ cái",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.3 REQ-SF-20",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP2-07",
+    "req_id": "REQ-SF-21",
+    "condition": "Đơn hàng COD có giá trị <= 5.000.000đ",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "KB-03 mục 2",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP2-08",
+    "req_id": "REQ-SF-21",
+    "condition": "Đơn hàng COD có giá trị > 5.000.000đ",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "KB-03 mục 2",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP2-09",
+    "req_id": "REQ-SF-22",
+    "condition": "Ngày hết hạn thẻ tín dụng ở quá khứ",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.3 REQ-SF-22",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP2-10",
+    "req_id": "REQ-SF-22",
+    "condition": "CVV thẻ tín dụng có độ dài khác 3-4 chữ số",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.3 REQ-SF-22",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP2-11",
+    "req_id": "REQ-SF-23",
+    "condition": "Số kỳ trả góp hợp lệ (3, 6, 9, 12)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.3 REQ-SF-23",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP2-12",
+    "req_id": "REQ-SF-23",
+    "condition": "Số kỳ trả góp không hợp lệ (ví dụ: 4, 5, 7)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.3 REQ-SF-23",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP2-13",
+    "req_id": "REQ-SF-32",
+    "condition": "Mật khẩu không đủ 8 ký tự",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Trung bình",
+    "source": "SRS 3.4 REQ-SF-32",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP2-14",
+    "req_id": "REQ-SF-32",
+    "condition": "Mật khẩu thiếu một trong các loại: chữ hoa, chữ thường, số, ký tự đặc biệt",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Trung bình",
+    "source": "SRS 3.4 REQ-SF-32",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP2-15",
+    "req_id": "REQ-API-02",
+    "condition": "Truy cập tài nguyên của người khác qua API",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 4.0 REQ-API-02",
+    "notes": ""
+  }
+]

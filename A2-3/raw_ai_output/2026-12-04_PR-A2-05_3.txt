@@ -1,0 +1,83 @@
+[
+  {
+    "condition_id": "PW2-01",
+    "req_id": "REQ-SF-15",
+    "condition": "(Giá trị hàng sau giảm giá < 500.000đ, Hạng thành viên = Thường, Kiện hàng cồng kềnh = Không)",
+    "technique": "Pairwise Testing",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 3, BA answer RV-01",
+    "notes": "BA answer RV-01"
+  },
+  {
+    "condition_id": "PW2-02",
+    "req_id": "REQ-SF-15",
+    "condition": "(Giá trị hàng sau giảm giá >= 500.000đ, Hạng thành viên = Thường, Kiện hàng cồng kềnh = Có)",
+    "technique": "Pairwise Testing",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 3, BA answer RV-01, BA answer RV-05",
+    "notes": "BA answer RV-01, BA answer RV-05"
+  },
+  {
+    "condition_id": "PW2-03",
+    "req_id": "REQ-SF-15",
+    "condition": "(Giá trị hàng sau giảm giá < 500.000đ, Hạng thành viên = Vàng, Kiện hàng cồng kềnh = Có)",
+    "technique": "Pairwise Testing",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 3, BA answer RV-01, BA answer RV-05",
+    "notes": "BA answer RV-01, BA answer RV-05"
+  },
+  {
+    "condition_id": "PW2-04",
+    "req_id": "REQ-SF-15",
+    "condition": "(Giá trị hàng sau giảm giá >= 500.000đ, Hạng thành viên = Vàng, Kiện hàng cồng kềnh = Không)",
+    "technique": "Pairwise Testing",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 3, BA answer RV-01",
+    "notes": "BA answer RV-01"
+  },
+  {
+    "condition_id": "PW2-05",
+    "req_id": "REQ-SF-21",
+    "condition": "(Giá trị đơn <= 5.000.000đ, Lịch sử từ chối COD = 0 lần)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "KB-03 mục 2",
+    "notes": ""
+  },
+  {
+    "condition_id": "PW2-06",
+    "req_id": "REQ-SF-21",
+    "condition": "(Giá trị đơn > 5.000.000đ, Lịch sử từ chối COD = 0 lần)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "KB-03 mục 2",
+    "notes": ""
+  },
+  {
+    "condition_id": "PW2-07",
+    "req_id": "REQ-SF-21",
+    "condition": "(Giá trị đơn <= 5.000.000đ, Lịch sử từ chối COD = 2 lần)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "KB-03 mục 2",
+    "notes": ""
+  },
+  {
+    "condition_id": "PW2-08",
+    "req_id": "REQ-SF-23",
+    "condition": "(Giá trị đơn < 3.000.000đ, Kỳ hạn = 3 tháng)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "KB-03 mục 3",
+    "notes": ""
+  },
+  {
+    "condition_id": "PW2-09",
+    "req_id": "REQ-SF-23",
+    "condition": "(Giá trị đơn >= 3.000.000đ, Kỳ hạn = 12 tháng)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "KB-03 mục 3",
+    "notes": ""
+  }
+]

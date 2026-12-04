@@ -1,0 +1,74 @@
+[
+  {
+    "condition_id": "ST11-01",
+    "req_id": "REQ-SF-01",
+    "condition": "Trạng thái giỏ hàng: Từ [Trống] sang [Có sản phẩm] khi thêm sản phẩm hợp lệ",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-01",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST11-02",
+    "req_id": "REQ-SF-02",
+    "condition": "Trạng thái giỏ hàng: Từ [Có sản phẩm] sang [Có sản phẩm] (không thay đổi) khi thêm sản phẩm hết hàng",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-02",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST11-03",
+    "req_id": "REQ-SF-04",
+    "condition": "Trạng thái giỏ hàng: Từ [Có sản phẩm] sang [Có sản phẩm] (cập nhật giá trị) khi thay đổi số lượng hợp lệ",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-04",
+    "notes": "BA answer RV-06"
+  },
+  {
+    "condition_id": "ST11-04",
+    "req_id": "REQ-SF-04",
+    "condition": "Trạng thái giỏ hàng: Từ [Có sản phẩm] sang [Trống] khi xóa dòng sản phẩm cuối cùng",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-04",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST11-05",
+    "req_id": "REQ-SF-11",
+    "condition": "Trạng thái Checkout: Từ [Bước 2: Đăng nhập] sang [Bước 3: Địa chỉ] khi xác thực thành công",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-11",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST11-06",
+    "req_id": "REQ-SF-13",
+    "condition": "Trạng thái Checkout: Từ [Bước 4: Phương thức thanh toán] sang [Đã thanh toán] khi chọn phương thức và hoàn tất",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-13",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST11-07",
+    "req_id": "REQ-SF-14",
+    "condition": "Trạng thái Đơn hàng: Từ [Đang thanh toán] sang [Đã tạo hóa đơn] khi thanh toán thành công",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-14",
+    "notes": ""
+  },
+  {
+    "condition_id": "ST11-08",
+    "req_id": "REQ-SF-30",
+    "condition": "Trạng thái Hóa đơn: Từ [Danh sách hóa đơn] sang [Chi tiết hóa đơn] khi chọn hóa đơn thuộc quyền sở hữu",
+    "technique": "State Transition",
+    "priority": "Cao",
+    "source": "SRS 3.4 REQ-SF-30",
+    "notes": ""
+  }
+]

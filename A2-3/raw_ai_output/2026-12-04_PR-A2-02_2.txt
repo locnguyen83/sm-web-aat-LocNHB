@@ -1,0 +1,119 @@
+[
+  {
+    "condition_id": "BVA11-01",
+    "req_id": "REQ-SF-01",
+    "condition": "Thêm sản phẩm vào giỏ với số lượng 1",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-01",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA11-02",
+    "req_id": "REQ-SF-01",
+    "condition": "Thêm sản phẩm vào giỏ với số lượng 10",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-01",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA11-03",
+    "req_id": "REQ-SF-02",
+    "condition": "Thêm sản phẩm có trạng thái 'Hết hàng' vào giỏ",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-02",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA11-04",
+    "req_id": "REQ-SF-04",
+    "condition": "Thay đổi số lượng sản phẩm trong giỏ về 1",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-04",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA11-05",
+    "req_id": "REQ-SF-04",
+    "condition": "Thay đổi số lượng sản phẩm trong giỏ về 10",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-04",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA11-06",
+    "req_id": "REQ-SF-11",
+    "condition": "Khách chưa đăng nhập truy cập bước 2 (Đăng nhập/Đăng ký)",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-11",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA11-07",
+    "req_id": "REQ-SF-13",
+    "condition": "Chọn phương thức thanh toán Chuyển khoản",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-13",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA11-08",
+    "req_id": "REQ-SF-13",
+    "condition": "Chọn phương thức thanh toán COD",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-13",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA11-09",
+    "req_id": "REQ-SF-13",
+    "condition": "Chọn phương thức thanh toán Thẻ tín dụng",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-13",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA11-10",
+    "req_id": "REQ-SF-13",
+    "condition": "Chọn phương thức thanh toán Mua trước trả sau",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-13",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA11-11",
+    "req_id": "REQ-SF-13",
+    "condition": "Chọn phương thức thanh toán Thẻ quà tặng",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-13",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA11-12",
+    "req_id": "REQ-SF-14",
+    "condition": "Thanh toán thành công tạo hóa đơn",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-14",
+    "notes": ""
+  },
+  {
+    "condition_id": "BVA11-13",
+    "req_id": "REQ-SF-30",
+    "condition": "Khách xem danh sách hóa đơn của chính mình",
+    "technique": "Boundary Value Analysis (BVA)",
+    "priority": "Cao",
+    "source": "SRS 3.4 REQ-SF-30",
+    "notes": ""
+  }
+]

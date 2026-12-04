@@ -1,0 +1,110 @@
+[
+  {
+    "condition_id": "EP-01",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm hợp lệ (1 đến 10)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "EP-02",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm không hợp lệ (nhỏ hơn 1)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "EP-03",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm không hợp lệ (11 đến 19)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "EP-04",
+    "req_id": "REQ-SF-06",
+    "condition": "Số lượng sản phẩm mua sỉ hợp lệ (20 đến 100)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Trung bình",
+    "source": "SRS 3.1 REQ-SF-06",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "EP-05",
+    "req_id": "REQ-SF-15",
+    "condition": "Giá trị hàng sau giảm giá dưới 500.000đ (có phí vận chuyển)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 3",
+    "notes": "BA answer RV-01"
+  },
+  {
+    "condition_id": "EP-06",
+    "req_id": "REQ-SF-15",
+    "condition": "Giá trị hàng sau giảm giá từ 500.000đ trở lên (miễn phí vận chuyển cơ bản)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 3",
+    "notes": "BA answer RV-01"
+  },
+  {
+    "condition_id": "EP-07",
+    "req_id": "REQ-SF-21",
+    "condition": "Tổng thanh toán đơn hàng COD hợp lệ (tối đa 5.000.000đ)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "—",
+    "source": "KB-03 mục 2",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP-08",
+    "req_id": "REQ-SF-21",
+    "condition": "Tổng thanh toán đơn hàng COD không hợp lệ (trên 5.000.000đ)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "—",
+    "source": "KB-03 mục 2",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP-09",
+    "req_id": "REQ-SF-23",
+    "condition": "Số kỳ trả góp hợp lệ (3, 6, 9, 12 tháng)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "—",
+    "source": "KB-03 mục 3",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP-10",
+    "req_id": "REQ-SF-23",
+    "condition": "Số kỳ trả góp không hợp lệ (ngoài danh sách 3, 6, 9, 12)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "—",
+    "source": "KB-03 mục 3",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP-11",
+    "req_id": "REQ-SF-32",
+    "condition": "Mật khẩu hợp lệ (tối thiểu 8 ký tự, có chữ hoa, chữ thường, số, ký tự đặc biệt)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Trung bình",
+    "source": "SRS 3.4 REQ-SF-32",
+    "notes": ""
+  },
+  {
+    "condition_id": "EP-12",
+    "req_id": "REQ-SF-32",
+    "condition": "Mật khẩu không hợp lệ (thiếu một trong các thành phần: độ dài, chữ hoa, chữ thường, số, ký tự đặc biệt)",
+    "technique": "Equivalence Partitioning (EP)",
+    "priority": "Trung bình",
+    "source": "SRS 3.4 REQ-SF-32",
+    "notes": ""
+  }
+]

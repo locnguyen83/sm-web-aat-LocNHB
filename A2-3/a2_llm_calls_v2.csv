@@ -1,0 +1,6 @@
+time,provider,model,tokens_in,tokens_out,cost_usd_equiv
+2026-12-04T08:54:24,gemini,gemini-3.1-flash-lite,5322,1583,0.0
+2026-12-04T08:54:29,gemini,gemini-3.1-flash-lite,5282,2761,0.0
+2026-12-04T08:54:32,gemini,gemini-3.1-flash-lite,5291,1600,0.0
+2026-12-04T08:54:35,gemini,gemini-3.1-flash-lite,5265,1231,0.0
+2026-12-04T08:54:39,gemini,gemini-3.1-flash-lite,5308,1086,0.0

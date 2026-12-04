@@ -1,0 +1,119 @@
+[
+  {
+    "condition_id": "PW-01",
+    "req_id": "REQ-SF-03",
+    "condition": "(Số lượng=1, Loại SKU=Mua thường)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "PW-02",
+    "req_id": "REQ-SF-03",
+    "condition": "(Số lượng=10, Loại SKU=Mua thường)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "PW-03",
+    "req_id": "REQ-SF-03",
+    "condition": "(Số lượng=20, Loại SKU=Mua sỉ)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "PW-04",
+    "req_id": "REQ-SF-03",
+    "condition": "(Số lượng=100, Loại SKU=Mua sỉ)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "PW-05",
+    "req_id": "REQ-SF-03",
+    "condition": "(Số lượng=15, Loại SKU=Mua thường)",
+    "technique": "Pairwise Testing",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "PW-06",
+    "req_id": "REQ-SF-15",
+    "condition": "(Giá trị hàng=400.000đ, Thành viên=Thường)",
+    "technique": "Pairwise Testing",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 3",
+    "notes": "BA answer RV-01"
+  },
+  {
+    "condition_id": "PW-07",
+    "req_id": "REQ-SF-15",
+    "condition": "(Giá trị hàng=600.000đ, Thành viên=Thường)",
+    "technique": "Pairwise Testing",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 3",
+    "notes": "BA answer RV-01"
+  },
+  {
+    "condition_id": "PW-08",
+    "req_id": "REQ-SF-15",
+    "condition": "(Giá trị hàng=400.000đ, Thành viên=Vàng)",
+    "technique": "Pairwise Testing",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 3",
+    "notes": "BA answer RV-01"
+  },
+  {
+    "condition_id": "PW-09",
+    "req_id": "REQ-SF-15",
+    "condition": "(Hàng cồng kềnh=Có, Thành viên=Vàng)",
+    "technique": "Pairwise Testing",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 4",
+    "notes": "BA answer RV-05"
+  },
+  {
+    "condition_id": "PW-10",
+    "req_id": "REQ-SF-21",
+    "condition": "(Phương thức=COD, Giá trị đơn=4.000.000đ)",
+    "technique": "Pairwise Testing",
+    "priority": "—",
+    "source": "KB-03 mục 2",
+    "notes": ""
+  },
+  {
+    "condition_id": "PW-11",
+    "req_id": "REQ-SF-21",
+    "condition": "(Phương thức=COD, Giá trị đơn=6.000.000đ)",
+    "technique": "Pairwise Testing",
+    "priority": "—",
+    "source": "KB-03 mục 2",
+    "notes": ""
+  },
+  {
+    "condition_id": "PW-12",
+    "req_id": "REQ-SF-23",
+    "condition": "(Phương thức=Mua trước trả sau, Kỳ hạn=3 tháng)",
+    "technique": "Pairwise Testing",
+    "priority": "—",
+    "source": "KB-03 mục 3",
+    "notes": ""
+  },
+  {
+    "condition_id": "PW-13",
+    "req_id": "REQ-SF-23",
+    "condition": "(Phương thức=Mua trước trả sau, Kỳ hạn=12 tháng)",
+    "technique": "Pairwise Testing",
+    "priority": "—",
+    "source": "KB-03 mục 3",
+    "notes": ""
+  }
+]

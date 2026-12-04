@@ -1,0 +1,110 @@
+[
+  {
+    "condition_id": "DT-01",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm nhập vào: 1 <= N <= 10",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT-02",
+    "req_id": "REQ-SF-03",
+    "condition": "Số lượng sản phẩm nhập vào: N < 1 hoặc N > 10 (ngoại trừ khoảng 20-100)",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.1 REQ-SF-03",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "DT-03",
+    "req_id": "REQ-SF-06",
+    "condition": "Số lượng sản phẩm nhập vào: 20 <= N <= 100",
+    "technique": "Decision Table",
+    "priority": "Trung bình",
+    "source": "SRS 3.1 REQ-SF-06",
+    "notes": "BA answer RV-02"
+  },
+  {
+    "condition_id": "DT-04",
+    "req_id": "REQ-SF-12",
+    "condition": "Điền đầy đủ các trường bắt buộc: địa chỉ, thành phố, tỉnh/bang, quốc gia, mã bưu chính",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-12",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT-05",
+    "req_id": "REQ-SF-12",
+    "condition": "Thiếu ít nhất một trong các trường bắt buộc: địa chỉ, thành phố, tỉnh/bang, quốc gia, mã bưu chính",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.2 REQ-SF-12",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT-06",
+    "req_id": "REQ-SF-15",
+    "condition": "Giá trị hàng sau giảm giá >= 500.000đ",
+    "technique": "Decision Table",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 3",
+    "notes": "BA answer RV-01"
+  },
+  {
+    "condition_id": "DT-07",
+    "req_id": "REQ-SF-15",
+    "condition": "Giá trị hàng sau giảm giá < 500.000đ",
+    "technique": "Decision Table",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 3",
+    "notes": "BA answer RV-01"
+  },
+  {
+    "condition_id": "DT-08",
+    "req_id": "REQ-SF-15",
+    "condition": "Đơn hàng có kiện hàng > 30kg",
+    "technique": "Decision Table",
+    "priority": "Trung bình",
+    "source": "KB-02 mục 4",
+    "notes": "BA answer RV-05"
+  },
+  {
+    "condition_id": "DT-09",
+    "req_id": "REQ-SF-21",
+    "condition": "Tổng thanh toán đơn hàng <= 5.000.000đ (cho phương thức COD)",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "KB-03 mục 2",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT-10",
+    "req_id": "REQ-SF-21",
+    "condition": "Tổng thanh toán đơn hàng > 5.000.000đ (cho phương thức COD)",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "KB-03 mục 2",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT-11",
+    "req_id": "REQ-SF-31",
+    "condition": "Truy cập hóa đơn thuộc sở hữu của tài khoản đang đăng nhập",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.4 REQ-SF-31",
+    "notes": ""
+  },
+  {
+    "condition_id": "DT-12",
+    "req_id": "REQ-SF-31",
+    "condition": "Truy cập hóa đơn không thuộc sở hữu của tài khoản đang đăng nhập",
+    "technique": "Decision Table",
+    "priority": "Cao",
+    "source": "SRS 3.4 REQ-SF-31",
+    "notes": ""
+  }
+]
